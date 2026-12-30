@@ -1,0 +1,68 @@
+# Local credentials and settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.kdbx
+.npmrc
+secrets.*
+credentials*.json
+
+# Local databases, imports and exports
+*.db
+*.db-*
+*.sqlite*
+*.csv
+*.parquet
+*.sql
+*.dump
+*.bak
+*.zip
+*.tar.gz
+/backend/schema_dump.json
+/docs/perf-test-results.json
+
+# Local notes and historical project documents
+/记录.txt
+/配置流程.md
+/docs/project-structure-explained.md
+/docs/db-schema-inventory.md
+/docs/prd/
+/data/文件表头说明.md
+
+# Python
+.venv*/
+venv*/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Frontend
+node_modules/
+.vite/
+dist/
+dist-ssr/
+build/
+*.tsbuildinfo
+coverage/
+
+# Editor, agent and OS state
+.omc/
+.codex/
+.claude/
+.idea/
+.vscode/
+.local/
+*.log
+.DS_Store
+Thumbs.db
